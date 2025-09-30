@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Standout Responsive Website</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <div class="brand">🌟 GVR NEXTGEN</div>
+    <nav>
+      <a href="#">Home</a>
+      <a href="#">Features</a>
+      <a href="#">About</a>
+      <a href="#">Contact</a>
+    </nav>
+    <button class="menu-toggle" onclick="toggleMenu()">☰</button>
+  </header>
+
+  <div id="mobile-menu" class="mobile-menu">
+    <a href="#">Home</a>
+    <a href="#">Features</a>
+    <a href="#">About</a>
+    <a href="#">Contact</a>
+  </div>
+
+  <section class="hero">
+    <h1>Responsive Website that <span>Stands Out</span></h1>
+    <p>Modern design, smooth animations, and perfect mobile-friendliness — this project will shine among 250 students!</p>
+    <button class="cta">Explore More</button>
+  </section>
+
+  <section class="grid">
+    <div class="card">💡 <h2>Creative</h2><p>Eye-catching design with custom fonts & gradients.</p></div>
+    <div class="card">📱 <h2>Responsive</h2><p>Perfectly adapts to mobiles, tablets, and desktops.</p></div>
+    <div class="card">⚡ <h2>Fast</h2><p>Optimized and lightweight with smooth transitions.</p></div>
+  </section>
+
+  <footer>
+    <p>© 2025 UniqueSite. Designed to Impress ✨</p>
+  </footer>
+
+  <script>
+    function toggleMenu(){
+      const menu = document.getElementById("mobile-menu");
+      menu.style.display = (menu.style.display === "block") ? "none" : "block";
+    }
+  </script>
+</body>
+</html>
